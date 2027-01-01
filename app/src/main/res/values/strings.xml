@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Ringo</string>
+    <string name="call_notification_channel_name">Ringo Incoming Calls</string>
+    <string name="call_notification_channel_desc">Full-screen incoming AI companion calls</string>
+    <string name="service_notification_channel_name">Ringo Active Services</string>
+    <string name="service_notification_channel_desc">Live call and offline wake word detection</string>
+    <string name="alerts_notification_channel_name">Ringo Alerts &amp; Failover</string>
+    <string name="alerts_notification_channel_desc">Missed calls, API key failover, and reminders</string>
+</resources>

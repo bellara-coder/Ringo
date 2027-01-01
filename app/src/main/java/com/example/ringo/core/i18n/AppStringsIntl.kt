@@ -1,0 +1,193 @@
+package com.example.ringo.core.i18n
+
+object AppStringsIntl {
+    private val base = AppStrings.English
+
+    val Hindi = base.copy(
+        appName = "रिंगो",
+        appTagline = "सही समय पर कॉल करने वाला आपका AI साथी",
+        navHome = "होम",
+        navTasks = "कार्य",
+        navHistory = "इतिहास",
+        navMemory = "स्मृति",
+        navSettings = "सेटिंग्स",
+        welcomeTitle = "रिंगो से मिलें",
+        welcomeSubtitle = "आवाज़ या टेक्स्ट से कुछ भी कहें। रिंगो योजना बनाता है, कॉल करता है, बात करता है और काम करता है।",
+        chooseUiLanguage = "ऐप की भाषा चुनें",
+        stepApiKeyTitle = "Gemini API कुंजी जोड़ें",
+        testKeyBtn = "कुंजी जांचें",
+        nextScheduledCall = "अगली निर्धारित कॉल",
+        talkToRingoNow = "अभी लाइव बात करें",
+        planAndScheduleBtn = "प्लान और शेड्यूल करें",
+        todaysPlanTitle = "आज के प्लान",
+        incomingCallTitle = "रिंगो कॉल कर रहा है...",
+        answerBtn = "उठाएं",
+        declineBtn = "काटें",
+        snoozeBtn = "10 मि. बाद",
+        endCallBtn = "कॉल समाप्त करें",
+        tasksTitle = "प्लान और कार्य",
+        studyTitle = "अध्ययन और टेस्ट कॉल",
+        wakeWordTitle = "ऑफ़लाइन वेक वर्ड",
+        historyTitle = "कॉल इतिहास",
+        memoryTitle = "रिंगो मेमोरी",
+        settingsTitle = "सेटिंग्स",
+        uiLanguageLabel = "ऐप इंटरफ़ेस भाषा",
+        themeSystem = "सिस्टम",
+        themeDark = "डार्क",
+        themeLight = "लाइट"
+    )
+
+    val Tamil = base.copy(
+        appName = "ரிங்கோ",
+        appTagline = "சரியான நேரத்தில் அழைக்கும் உங்கள் AI தோழன்",
+        navHome = "முகப்பு",
+        navTasks = "பணிகள்",
+        navHistory = "வரலாறு",
+        navMemory = "நினைவகம்",
+        navSettings = "அமைப்புகள்",
+        welcomeTitle = "ரிங்கோவை சந்தியுங்கள்",
+        chooseUiLanguage = "பயன்பாட்டு மொழி",
+        stepApiKeyTitle = "Gemini API விசையை இணைக்கவும்",
+        testKeyBtn = "விசையை சோதிக்கவும்",
+        nextScheduledCall = "அடுத்த அழைப்பு",
+        talkToRingoNow = "இப்போது நேரலையில் பேசுங்கள்",
+        planAndScheduleBtn = "திட்டமிடு",
+        todaysPlanTitle = "இன்றைய திட்டங்கள்",
+        incomingCallTitle = "ரிங்கோ அழைக்கிறது...",
+        answerBtn = "ஏற்கவும்",
+        declineBtn = "நிராகரி",
+        snoozeBtn = "10 நிமி. தள்ளிவை",
+        endCallBtn = "அழைப்பை முடி",
+        tasksTitle = "திட்டங்கள் & பணிகள்",
+        studyTitle = "படிப்பு & தேர்வு அழைப்புகள்",
+        wakeWordTitle = "ஆஃப்லைன் எழுப்பு சொல்",
+        historyTitle = "அழைப்பு வரலாறு",
+        memoryTitle = "ரிங்கோ நினைவகம்",
+        settingsTitle = "அமைப்புகள்",
+        uiLanguageLabel = "பயன்பாட்டு மொழி"
+    )
+
+    val Kannada = base.copy(
+        appName = "ರಿಂಗೋ",
+        appTagline = "ಸರಿಯಾದ ಸಮಯದಲ್ಲಿ ಕರೆ ಮಾಡುವ AI ಸಂಗಾತಿ",
+        navHome = "ಮುಖಪುಟ",
+        navTasks = "ಕಾರ್ಯಗಳು",
+        navHistory = "ಇತಿಹಾಸ",
+        navMemory = "ನೆನಪು",
+        navSettings = "ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+        welcomeTitle = "ರಿಂಗೋವನ್ನು ಭೇಟಿಯಾಗಿ",
+        chooseUiLanguage = "ಆ್ಯಪ್ ಭಾಷೆ",
+        nextScheduledCall = "ಮುಂದಿನ ನಿಗದಿತ ಕರೆ",
+        talkToRingoNow = "ಈಗಲೇ ನೇರವಾಗಿ ಮಾತನಾಡಿ",
+        incomingCallTitle = "ರಿಂಗೋ ಕರೆ ಮಾಡುತ್ತಿದೆ...",
+        answerBtn = "ಸ್ವೀಕರಿಸಿ",
+        declineBtn = "ತಿರಸ್ಕರಿಸಿ",
+        endCallBtn = "ಕರೆ ಮುಗಿಸಿ",
+        settingsTitle = "ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+        uiLanguageLabel = "ಆ್ಯಪ್ ಭಾಷೆ"
+    )
+
+    val Telugu = base.copy(
+        appName = "రింగో",
+        appTagline = "సరైన సమయంలో కాల్ చేసే మీ AI నేస్తం",
+        navHome = "హోమ్",
+        navTasks = "పనులు",
+        navHistory = "చరిత్ర",
+        navMemory = "జ్ఞాపకం",
+        navSettings = "సెట్టింగ్స్",
+        welcomeTitle = "రింగోను కలవండి",
+        chooseUiLanguage = "యాప్ భాష",
+        nextScheduledCall = "తదుపరి షెడ్యూల్డ్ కాల్",
+        talkToRingoNow = "ఇప్పుడే లైవ్‌లో మాట్లాడండి",
+        incomingCallTitle = "రింగో కాల్ చేస్తోంది...",
+        answerBtn = "స్వీకరించు",
+        declineBtn = "తిరస్కరించు",
+        endCallBtn = "కాల్ ముగించు",
+        settingsTitle = "సెట్టింగ్స్",
+        uiLanguageLabel = "యాప్ భాష"
+    )
+
+    val Arabic = base.copy(
+        appName = "رينغو",
+        appTagline = "رفيقك الذكي الذي يتصل بك في الوقت المناسب",
+        navHome = "الرئيسية",
+        navTasks = "المهام",
+        navHistory = "السجل",
+        navMemory = "الذاكرة",
+        navSettings = "الإعدادات",
+        welcomeTitle = "تعرّف على رينغو",
+        chooseUiLanguage = "لغة التطبيق",
+        nextScheduledCall = "المكالمة المجدولة التالية",
+        talkToRingoNow = "تحدث مباشرة الآن",
+        incomingCallTitle = "رينغو يتصل بك...",
+        answerBtn = "رد",
+        declineBtn = "رفض",
+        snoozeBtn = "تأجيل 10 د",
+        endCallBtn = "إنهاء المكالمة",
+        settingsTitle = "الإعدادات",
+        uiLanguageLabel = "لغة التطبيق"
+    )
+
+    val Spanish = base.copy(
+        appName = "Ringo",
+        appTagline = "El compañero de IA que te llama a tiempo",
+        navHome = "Inicio",
+        navTasks = "Tareas",
+        navHistory = "Historial",
+        navMemory = "Memoria",
+        navSettings = "Ajustes",
+        welcomeTitle = "Conoce a Ringo",
+        chooseUiLanguage = "Idioma de la app",
+        nextScheduledCall = "Próxima llamada programada",
+        talkToRingoNow = "Hablar en vivo ahora",
+        incomingCallTitle = "Ringo te está llamando...",
+        answerBtn = "Responder",
+        declineBtn = "Rechazar",
+        snoozeBtn = "Posponer 10m",
+        endCallBtn = "Colgar",
+        settingsTitle = "Ajustes",
+        uiLanguageLabel = "Idioma de la interfaz"
+    )
+
+    val French = base.copy(
+        appName = "Ringo",
+        appTagline = "Le compagnon IA qui vous appelle au bon moment",
+        navHome = "Accueil",
+        navTasks = "Tâches",
+        navHistory = "Historique",
+        navMemory = "Mémoire",
+        navSettings = "Paramètres",
+        welcomeTitle = "Découvrez Ringo",
+        chooseUiLanguage = "Langue de l'application",
+        nextScheduledCall = "Prochain appel programmé",
+        talkToRingoNow = "Parler en direct",
+        incomingCallTitle = "Ringo vous appelle...",
+        answerBtn = "Répondre",
+        declineBtn = "Refuser",
+        snoozeBtn = "Rappeler 10m",
+        endCallBtn = "Raccrocher",
+        settingsTitle = "Paramètres",
+        uiLanguageLabel = "Langue de l'interface"
+    )
+
+    val German = base.copy(
+        appName = "Ringo",
+        appTagline = "Dein KI-Begleiter, der dich rechtzeitig anruft",
+        navHome = "Start",
+        navTasks = "Aufgaben",
+        navHistory = "Verlauf",
+        navMemory = "Speicher",
+        navSettings = "Einstellungen",
+        welcomeTitle = "Triff Ringo",
+        chooseUiLanguage = "App-Sprache",
+        nextScheduledCall = "Nächster geplanter Anruf",
+        talkToRingoNow = "Jetzt live sprechen",
+        incomingCallTitle = "Ringo ruft an...",
+        answerBtn = "Annehmen",
+        declineBtn = "Ablehnen",
+        snoozeBtn = "10 Min. später",
+        endCallBtn = "Auflegen",
+        settingsTitle = "Einstellungen",
+        uiLanguageLabel = "Oberflächensprache"
+    )
+}

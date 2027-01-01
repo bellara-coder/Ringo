@@ -1,0 +1,10 @@
+{
+  "name": "Ringo",
+  "description": "Personal AI voice companion that calls, talks, plans, studies, and acts on your schedule in Malayalam, English, and more.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
